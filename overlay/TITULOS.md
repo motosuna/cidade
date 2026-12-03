@@ -4,7 +4,7 @@ Formato: toda história começa com **"Nessa cidade..."** e uma regra estranha q
 Quando um título for usado, marque com `[x]` e escreva o nome da pasta do vídeo do lado.
 
 ## Corpo e aparência
-- [ ] Nessa cidade, toda vez que você mente, o seu nariz cresce.
+- [x] Nessa cidade, toda vez que você mente, o seu nariz cresce. (nariz_cresce)
 - [ ] Nessa cidade, a sua altura muda conforme o seu humor.
 - [ ] Nessa cidade, quem fica com raiva vira um tomate.
 - [ ] Nessa cidade, o seu cabelo muda de cor com o que você pensa.
