@@ -1,0 +1,259 @@
+{
+ "cast": {
+  "leo": "red",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, toda vez que alguém fala o seu nome, você cai no chão.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -10,
+     0.5,
+     -90
+    ],
+    "mia": [
+     8,
+     -1.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "O Caio odiava o próprio nome.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "angry",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "A melhor amiga dele, a Bia, falava o nome dele o dia inteiro.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     60
+    ],
+    "mia": [
+     2.5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      -2.5,
+      0.5
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "at": 0
+    },
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Caio! Caio! Caio!",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -2.5,
+     0.5,
+     60
+    ],
+    "mia": [
+     2.5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "Então o Caio mudou de nome para um que ninguém consegue falar.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     15
+    ],
+    "mia": [
+     3,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "confused",
+     "at": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "turn": 20,
+     "at": "w10"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w6"
+    }
+   ]
+  }
+ ]
+}

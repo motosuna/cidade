@@ -1,0 +1,12 @@
+{
+  "lang": "pt-br",
+  "voice": {
+    "provider": "kokoro",
+    "speed": 1.1,
+    "edge_voice": "pt-BR-AntonioNeural",
+    "kokoro_voice": "pm_santa",
+    "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "blender": "",
+  "render_jobs": 3
+}

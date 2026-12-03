@@ -1,0 +1,60 @@
+name: Render video
+on:
+  workflow_dispatch:
+    inputs:
+      clip: {description: "Pasta do video em clips/", required: true}
+      quality: {description: "final (1080x1920) ou preview (540x960)", default: "final"}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {segs: "${{ steps.s.outputs.segs }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: s
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json,re
+          p=json.load(open("clips/${{ inputs.clip }}/plan.json"))
+          print("segs="+json.dumps(list(range(len(p["beats"])))))
+          P
+  segment:
+    needs: plan
+    runs-on: ubuntu-24.04
+    strategy: {fail-fast: false, max-parallel: 20, matrix: {seg: "${{ fromJSON(needs.plan.outputs.segs) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: ci/setup.sh "${{ inputs.clip }}"
+      - name: Render segment ${{ matrix.seg }}
+        working-directory: engine
+        env: {EGL_PLATFORM: surfaceless}
+        run: |
+          if [ "${{ inputs.quality }}" = "final" ]; then Q="--res 1080x1920 --samples 24 --quality final"; else Q="--res 540x960 --samples 8"; fi
+          python bounce/tools/story_render.py "bounce/clips/${{ inputs.clip }}" $Q --segs ${{ matrix.seg }} --jobs 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}
+          retention-days: 2
+  join:
+    needs: segment
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: ci/setup.sh "${{ inputs.clip }}"
+      - uses: actions/download-artifact@v4
+        with: {pattern: "seg-*", path: segs_dl}
+      - name: Join, captions, music
+        working-directory: engine
+        env: {EGL_PLATFORM: surfaceless}
+        run: |
+          C="bounce/clips/${{ inputs.clip }}"; mkdir -p $C/segs
+          for d in ../segs_dl/seg-*; do cp -r "$d" "$C/segs/${d##*seg-}"; done
+          if [ "${{ inputs.quality }}" = "final" ]; then Q="--res 1080x1920 --samples 24 --quality final"; else Q="--res 540x960 --samples 8"; fi
+          python bounce/tools/story_render.py "$C" $Q --only-post
+          cp $C/out.mp4 "../${{ inputs.clip }}.mp4"
+      - uses: actions/upload-artifact@v4
+        with: {name: "video-${{ inputs.clip }}", path: "${{ inputs.clip }}.mp4", retention-days: 30}
