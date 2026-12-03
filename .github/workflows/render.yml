@@ -4,6 +4,7 @@ on:
     inputs:
       clip: {description: "Pasta do video em clips/", required: true}
       quality: {description: "fast (1080, rapido) | final (1080, lento) | preview (540)", default: "fast"}
+permissions: {contents: write, actions: read}
 jobs:
   plan:
     runs-on: ubuntu-24.04
@@ -62,3 +63,6 @@ jobs:
           cp $C/out.mp4 "../${{ inputs.clip }}.mp4"
       - uses: actions/upload-artifact@v4
         with: {name: "video-${{ inputs.clip }}", path: "${{ inputs.clip }}.mp4", retention-days: 30}
+      - name: Save video on branch video/<clip>
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: ci/publish.sh "${{ inputs.clip }}" "${{ inputs.clip }}.mp4"
