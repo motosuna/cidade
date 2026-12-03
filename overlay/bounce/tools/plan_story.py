@@ -379,6 +379,13 @@ def _contact(S, a, b, t0, t1):
     S.contacts.append(((a.name, b.name), t0, t1))
 
 
+def nose_to(a, t, length, dur=0.4):
+    """Liar nose (Pinocchio): baked "nose" = extra length in studs, 0 = no nose. Rendered by blender_render."""
+    if not hasattr(a, "nose_keys"):
+        a.nose_keys = [(0.0, getattr(a, "nose_start", 0.0), 0.0)]
+    a.nose_keys.append((t, max(0.0, min(8.0, length)), dur))
+
+
 def bug_to(a, t, stage, dur=0.6):
     if not hasattr(a, "bug_keys"):
         a.bug_keys = [(0.0, getattr(a, "bug_start", 0.0), 0.0)]
@@ -472,6 +479,10 @@ def build_beat(plan, i):
             _sink_layer(actors[name])
             if BELLY:
                 girth_to(actors[name], 0.0, pl[3] / GIRTH_AT, 0.0)
+    for name, ln in (b.get("noses") or {}).items():     # "noses": {"leo": 2} = starts the beat with that nose
+        if name in actors:
+            actors[name].nose_start = float(ln)
+            nose_to(actors[name], 0.0, float(ln), 0.0)
     for name, st in (b.get("bugs") or {}).items():      # "bugs": {"lily": 2} = starts the beat at that bug stage
         if name in actors:
             actors[name].bug_start = float(st)
@@ -676,6 +687,17 @@ def build_beat(plan, i):
             U.give(a, actors[d["to"]], t, d.get("item", "cookie"),
                    hold_to=at(d["until"]) if "until" in d else dur)
             busy.add(d["to"])
+            reactions.append((t, a))
+        elif verb == "nose":                         # {"to": studs (0 = gone), "dur"}: nose grows / shrinks
+            ln = float(d.get("to", 1.5))
+            old = a.nose_keys[-1][1] if getattr(a, "nose_keys", None) else 0.0
+            nose_to(a, t, ln, d.get("dur", 0.45 if ln > old else 0.3))
+            px, py = a.value("root.x", t), a.value("root.y", t)
+            if ln > old:
+                S.effect(t, "sfx", name=d.get("sfx", "boing"), gain=0.55)
+            else:
+                S.effect(t, "sparkle", pos=(px, py, 5.0), n=3, area=0.8)
+                S.effect(t, "sfx", name="sparkle", gain=0.6)
             reactions.append((t, a))
         elif verb == "bug":                          # {"to": 1 spots | 2 antennae | 3 wings, "dur"}
             st_ = float(d.get("to", 1))

@@ -1,0 +1,1012 @@
+{
+ "cast": {
+  "pedro": "theo",
+  "mae": "mom",
+  "prof": "teacher",
+  "ana": "zoe",
+  "pai": "dad",
+  "diretor": "principal"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, toda vez que você mente, o seu nariz cresce.",
+   "set": "school_front",
+   "place": {
+    "pedro": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 1.6,
+     "at": "w9"
+    },
+    {
+     "who": "pedro",
+     "do": "shock",
+     "at": "w10"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "follow": true,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "O Pedro era o maior mentiroso da cidade.",
+   "set": "driveway",
+   "place": {
+    "pedro": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Um dia, a mãe dele perguntou: você escovou os dentes?",
+   "set": "driveway",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -55
+    ],
+    "mae": [
+     3,
+     0.5,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "pose",
+     "pose": "hips",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "mae",
+     "do": "point",
+     "xy": [
+      -3,
+      0.5
+     ],
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "mae",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Escovei sim, mãe! E o nariz cresceu um palmo.",
+   "set": "driveway",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -55
+    ],
+    "mae": [
+     3,
+     0.5,
+     55
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 0.9,
+     "at": "w6"
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "face": "angry",
+     "at": "w7"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Depois, o pai perguntou quem quebrou o abajur da sala.",
+   "set": "bedroom",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -55
+    ],
+    "pai": [
+     3,
+     0.5,
+     55
+    ]
+   },
+   "noses": {
+    "pedro": 0.9
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "abajur",
+     "pos": [
+      0.5,
+      -3.0,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "pai",
+     "do": "pose",
+     "pose": "hips",
+     "face": "angry",
+     "at": "w2"
+    },
+    {
+     "who": "pai",
+     "do": "point",
+     "xy": [
+      0.5,
+      -3.0
+     ],
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pai",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": [
+      "pai",
+      "prop:abajur"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Foi o vento, pai! E o nariz cresceu mais ainda.",
+   "set": "bedroom",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -55
+    ],
+    "pai": [
+     3,
+     0.5,
+     55
+    ]
+   },
+   "noses": {
+    "pedro": 0.9
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "abajur",
+     "pos": [
+      0.5,
+      -3.0,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 1.6,
+     "at": "w7"
+    },
+    {
+     "who": "pai",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "close",
+     "height": "chest",
+     "az": -45,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Na escola, a professora pediu o dever de casa.",
+   "set": "school_hall",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -60
+    ],
+    "prof": [
+     3,
+     0.5,
+     60
+    ]
+   },
+   "noses": {
+    "pedro": 1.6
+   },
+   "do": [
+    {
+     "who": "prof",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "neutral",
+     "at": "w4"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "worried",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "O cachorro comeu, ele disse. E o nariz cresceu mais dois palmos.",
+   "set": "school_hall",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -60
+    ],
+    "prof": [
+     3,
+     0.5,
+     60
+    ]
+   },
+   "noses": {
+    "pedro": 1.6
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 2.8,
+     "at": "w8"
+    },
+    {
+     "who": "prof",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 45,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Até o diretor ouviu e veio ver o tamanho daquilo.",
+   "set": "school_hall",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -60
+    ],
+    "prof": [
+     3,
+     0.5,
+     60
+    ],
+    "diretor": [
+     11,
+     1.5,
+     90
+    ]
+   },
+   "noses": {
+    "pedro": 2.8
+   },
+   "do": [
+    {
+     "who": "diretor",
+     "do": "walk",
+     "to": [
+      6.8,
+      3.2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "diretor",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "diretor",
+     "size": "wide",
+     "height": "chest",
+     "az": -45,
+     "follow": true,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 45,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "No almoço, a Ana perguntou quem comeu o biscoito dela.",
+   "set": "cafeteria",
+   "place": {
+    "pedro": [
+     -2.5,
+     0.5,
+     -50
+    ],
+    "ana": [
+     3,
+     0.5,
+     55
+    ]
+   },
+   "noses": {
+    "pedro": 2.8
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "hold",
+     "item": "cookie",
+     "arm": "down",
+     "at": 0,
+     "until": "w9+1"
+    },
+    {
+     "who": "ana",
+     "do": "face",
+     "face": "sad",
+     "at": "w3"
+    },
+    {
+     "who": "ana",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "ana",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Não fui eu! E o nariz atravessou o refeitório inteiro.",
+   "set": "cafeteria",
+   "place": {
+    "pedro": [
+     -4,
+     0.5,
+     -90
+    ],
+    "ana": [
+     2,
+     -2.5,
+     45
+    ]
+   },
+   "noses": {
+    "pedro": 2.8
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 6.5,
+     "at": "w6",
+     "dur": 0.7
+    },
+    {
+     "who": "ana",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 55,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Todo mundo começou a rir, e o Pedro ficou com vergonha.",
+   "set": "cafeteria",
+   "place": {
+    "pedro": [
+     -4,
+     0.5,
+     -90
+    ],
+    "ana": [
+     2,
+     -2.5,
+     45
+    ]
+   },
+   "noses": {
+    "pedro": 6.5
+   },
+   "do": [
+    {
+     "who": "ana",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "face": "teary",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "ana",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w2"
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Ele tentou esconder o nariz de todo jeito, mas não deu.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     0,
+     0.5,
+     -20
+    ]
+   },
+   "noses": {
+    "pedro": 6.5
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "cover",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "face": "sad",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Então ele fez uma coisa que nunca tinha feito.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "noses": {
+    "pedro": 6.5
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "walk",
+     "to": [
+      -1,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "pose",
+     "pose": "think",
+     "face": "sad",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "follow": true,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Desculpa, Ana. Fui eu que comi o seu biscoito.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -35
+    ],
+    "ana": [
+     4.5,
+     0.5,
+     60
+    ]
+   },
+   "noses": {
+    "pedro": 6.5
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "give",
+     "to": "ana",
+     "item": "cookie",
+     "at": "w2"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "ana",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "ana",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "E o nariz encolheu na hora.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -35
+    ],
+    "ana": [
+     4.5,
+     0.5,
+     60
+    ]
+   },
+   "noses": {
+    "pedro": 6.5
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 0,
+     "at": "w3"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "ana",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "A Ana até dividiu o biscoito com ele.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -35
+    ],
+    "ana": [
+     4.5,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "ana",
+     "do": "give",
+     "to": "pedro",
+     "item": "cookie",
+     "at": "w2"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Agora o Pedro só fala a verdade... quase sempre.",
+   "set": "school_front",
+   "place": {
+    "pedro": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "pedro",
+     "do": "nose",
+     "to": 0.5,
+     "at": "w7"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "face": "smug",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "close",
+     "height": "chest",
+     "az": -60,
+     "at": "w7"
+    }
+   ]
+  }
+ ]
+}

@@ -335,6 +335,67 @@ def _bug_update(name, st, vis, t_now):
             o.hide_render = (not vis) or w <= 0.02
 
 
+# liar nose (baked "nose" = extra length in studs): a skin-coloured stick with a round tip out of the face
+NOSES = {}
+
+
+def _nose_kit(aname, rig, avatar):
+    from mathutils import Vector as _V
+    head = rig["parts"].get("Head")
+    if head is None:
+        return
+    col = (0.96, 0.80, 0.69)
+    try:
+        ad = os.path.join(ROOT, "assets", "avatars_classic", avatar)
+        if not os.path.isdir(ad):
+            ad = os.path.join(ROOT, "assets", "avatars", avatar)
+        col = tuple(json.load(open(os.path.join(ad, "avatar.json")))["parts"]["Head"]["color"][:3])
+    except Exception:
+        pass
+    hexc = "#%02x%02x%02x" % tuple(int(max(0, min(1, c)) * 255) for c in col)
+    m = bsets.mat("nose_" + aname, hexc, 0.5)
+    bb = [_V(c) for c in head.bound_box]
+    lo = _V((min(c.x for c in bb), min(c.y for c in bb), min(c.z for c in bb)))
+    hi = _V((max(c.x for c in bb), max(c.y for c in bb), max(c.z for c in bb)))
+    piv = bpy.data.objects.new(aname + "_nosepiv", None)
+    scene.collection.objects.link(piv)
+    piv.parent = head
+    piv.location = ((lo.x + hi.x) / 2, hi.y - 0.12, lo.z + (hi.z - lo.z) * 0.42)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.17, depth=1.0)
+    stick = bpy.context.active_object
+    bpy.ops.object.shade_smooth()
+    stick.data.materials.append(m)
+    stick.parent = piv
+    stick.rotation_euler = (math.radians(90), 0, 0)
+    bpy.ops.mesh.primitive_uv_sphere_add(segments=16, ring_count=10, radius=0.24)
+    tip = bpy.context.active_object
+    bpy.ops.object.shade_smooth()
+    tip.data.materials.append(m)
+    tip.parent = piv
+    for o in (stick, tip):
+        o.hide_render = True
+    NOSES[aname] = (stick, tip)
+
+
+for aname, rig in rigs.items():
+    if any(fr["actors"].get(aname, {}).get("nose", 0) > 0 for fr in frames):
+        _nose_kit(aname, rig, data["actors"][aname])
+
+
+def _nose_update(name, st, vis):
+    stick, tip = NOSES[name]
+    L = st.get("nose", 0.0)
+    show = vis and L > 0.02
+    stick.hide_render = tip.hide_render = not show
+    if show:
+        L2 = 0.25 + L
+        stick.scale = (1.0, 1.0, max(0.01, L2))
+        stick.location = (0, L2 / 2, 0)
+        tip.location = (0, L2, 0)
+        s = min(1.0, 0.4 + L)
+        tip.scale = (s, s, s)
+
+
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
 HOLES = {}
 
@@ -593,6 +654,8 @@ def _apply_frame(scn, *_):
                 root.scale = (rad, rad, 1.0)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
+        if name in NOSES:
+            _nose_update(name, st, vis)
         if name in BELLY:
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03

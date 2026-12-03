@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       clip: {description: "Pasta do video em clips/", required: true}
-      quality: {description: "fast (1080, rapido) | final (1080, lento) | preview (540)", default: "fast"}
+      quality: {description: "hd720 (720p) | fast (1080, rapido) | final (1080, lento) | preview (540)", default: "fast"}
 permissions: {contents: write, actions: read}
 jobs:
   plan:
@@ -33,6 +33,7 @@ jobs:
           case "${{ inputs.quality }}" in
             final) Q="--res 1080x1920 --samples 24 --quality final";;
             preview) Q="--res 540x960 --samples 8 --quality preview";;
+            hd720) Q="--res 720x1280 --samples 8 --quality preview";;
             *) Q="--res 1080x1920 --samples 8 --quality preview";;
           esac
           python bounce/tools/story_render.py "bounce/clips/${{ inputs.clip }}" $Q --segs ${{ matrix.c.seg }} --frames ${{ matrix.c.frames }} --jobs 1 --no-post
