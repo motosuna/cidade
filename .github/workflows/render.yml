@@ -31,7 +31,7 @@ jobs:
         env: {EGL_PLATFORM: surfaceless}
         run: |
           if [ "${{ inputs.quality }}" = "final" ]; then Q="--res 1080x1920 --samples 24 --quality final"; else Q="--res 540x960 --samples 8"; fi
-          python bounce/tools/story_render.py "bounce/clips/${{ inputs.clip }}" $Q --segs ${{ matrix.seg }} --jobs 1
+          python bounce/tools/story_render.py "bounce/clips/${{ inputs.clip }}" $Q --segs ${{ matrix.seg }} --jobs 1 --no-post
       - uses: actions/upload-artifact@v4
         with:
           name: seg-${{ matrix.seg }}
