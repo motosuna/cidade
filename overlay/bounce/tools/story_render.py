@@ -30,6 +30,7 @@ ap.add_argument("--samples", type=int, default=12)
 ap.add_argument("--quality", default=None)
 ap.add_argument("--segs", default=None)
 ap.add_argument("--only-post", action="store_true")
+ap.add_argument("--frames", default=None, help="a-b (1-based, inside the segment): render only these frames of one segment")
 ap.add_argument("--no-post", action="store_true", help="only render the segments (one machine per segment)")
 ap.add_argument("--ambience", action="store_true", help="add per-set ambience beds (off by default: user 2026-11-18)")
 ap.add_argument("--jobs", type=int, default=3, help="segments rendered at the same time")
@@ -54,6 +55,8 @@ if not args.only_post:
                "--res", args.res, "--samples", str(args.samples), "--sheet-only", "--out", out]
         if args.quality:
             cmd += ["--quality", args.quality]
+        if args.frames:
+            cmd += ["--frames", args.frames]
         env = dict(os.environ, SEG=str(i))
         r = subprocess.run(cmd, env=env, capture_output=True, text=True)
         ok = "done ->" in r.stdout

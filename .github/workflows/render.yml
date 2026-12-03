@@ -3,42 +3,47 @@ on:
   workflow_dispatch:
     inputs:
       clip: {description: "Pasta do video em clips/", required: true}
-      quality: {description: "final (1080x1920) ou preview (540x960)", default: "final"}
+      quality: {description: "fast (1080, rapido) | final (1080, lento) | preview (540)", default: "fast"}
 jobs:
   plan:
     runs-on: ubuntu-24.04
-    outputs: {segs: "${{ steps.s.outputs.segs }}"}
+    outputs: {chunks: "${{ steps.s.outputs.chunks }}"}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q numpy && ci/setup.sh "${{ inputs.clip }}" light
       - id: s
-        run: |
-          python3 - <<'P' >> "$GITHUB_OUTPUT"
-          import json,re
-          p=json.load(open("clips/${{ inputs.clip }}/plan.json"))
-          print("segs="+json.dumps(list(range(len(p["beats"])))))
-          P
-  segment:
+        run: echo "chunks=$(python ci/chunks.py engine/bounce/clips/${{ inputs.clip }} 18)" >> "$GITHUB_OUTPUT"
+  piece:
     needs: plan
     runs-on: ubuntu-24.04
-    strategy: {fail-fast: false, max-parallel: 20, matrix: {seg: "${{ fromJSON(needs.plan.outputs.segs) }}"}}
+    strategy: {fail-fast: false, max-parallel: 20, matrix: {c: "${{ fromJSON(needs.plan.outputs.chunks) }}"}}
+    name: piece ${{ matrix.c.seg }} (${{ matrix.c.frames }})
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - run: ci/setup.sh "${{ inputs.clip }}"
-      - name: Render segment ${{ matrix.seg }}
+      - name: Render
         working-directory: engine
         env: {EGL_PLATFORM: surfaceless}
         run: |
-          if [ "${{ inputs.quality }}" = "final" ]; then Q="--res 1080x1920 --samples 24 --quality final"; else Q="--res 540x960 --samples 8"; fi
-          python bounce/tools/story_render.py "bounce/clips/${{ inputs.clip }}" $Q --segs ${{ matrix.seg }} --jobs 1 --no-post
+          case "${{ inputs.quality }}" in
+            final) Q="--res 1080x1920 --samples 24 --quality final";;
+            preview) Q="--res 540x960 --samples 8 --quality preview";;
+            *) Q="--res 1080x1920 --samples 8 --quality preview";;
+          esac
+          python bounce/tools/story_render.py "bounce/clips/${{ inputs.clip }}" $Q --segs ${{ matrix.c.seg }} --frames ${{ matrix.c.frames }} --jobs 1 --no-post
       - uses: actions/upload-artifact@v4
         with:
-          name: seg-${{ matrix.seg }}
-          path: engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.seg }}
+          name: seg-${{ matrix.c.seg }}-${{ matrix.c.frames }}
+          path: |
+            engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.c.seg }}/bake.json
+            engine/bounce/clips/${{ inputs.clip }}/segs/${{ matrix.c.seg }}/frames
           retention-days: 2
   join:
-    needs: segment
+    needs: piece
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -49,12 +54,11 @@ jobs:
         with: {pattern: "seg-*", path: segs_dl}
       - name: Join, captions, music
         working-directory: engine
-        env: {EGL_PLATFORM: surfaceless}
         run: |
-          C="bounce/clips/${{ inputs.clip }}"; mkdir -p $C/segs
-          for d in ../segs_dl/seg-*; do cp -r "$d" "$C/segs/${d##*seg-}"; done
-          if [ "${{ inputs.quality }}" = "final" ]; then Q="--res 1080x1920 --samples 24 --quality final"; else Q="--res 540x960 --samples 8"; fi
-          python bounce/tools/story_render.py "$C" $Q --only-post
+          C="bounce/clips/${{ inputs.clip }}"
+          for d in ../segs_dl/seg-*; do s=${d##*seg-}; s=${s%%-*}; mkdir -p "$C/segs/$s"; cp -r "$d/." "$C/segs/$s/"; done
+          ls $C/segs/*/frames | head -3; for s in $C/segs/*; do echo "$s $(ls $s/frames | wc -l) frames"; done
+          python bounce/tools/story_render.py "$C" --only-post
           cp $C/out.mp4 "../${{ inputs.clip }}.mp4"
       - uses: actions/upload-artifact@v4
         with: {name: "video-${{ inputs.clip }}", path: "${{ inputs.clip }}.mp4", retention-days: 30}
