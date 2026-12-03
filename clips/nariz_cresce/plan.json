@@ -203,7 +203,7 @@
      "on": "pedro",
      "size": "close",
      "height": "chest",
-     "az": -45,
+     "az": 45,
      "at": "w5"
     }
    ]
@@ -347,7 +347,7 @@
      "on": "pedro",
      "size": "close",
      "height": "chest",
-     "az": -45,
+     "az": 45,
      "at": "w6"
     }
    ]
@@ -702,7 +702,7 @@
      "on": "ana",
      "size": "medium",
      "height": "chest",
-     "az": 0,
+     "az": -35,
      "at": "w2"
     },
     {
