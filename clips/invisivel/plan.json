@@ -1,0 +1,939 @@
+{
+ "cast": {
+  "sofia": "mia",
+  "prof": "teacher",
+  "tiago": "ben",
+  "ana": "zoe"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, quem fica com vergonha fica invisível.",
+   "set": "school_front",
+   "place": {
+    "sofia": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "walk",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "blushing",
+     "at": "w4"
+    },
+    {
+     "who": "sofia",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4"
+    },
+    {
+     "who": "sofia",
+     "do": "vanish",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "follow": true,
+     "at": 0
+    },
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "E a Sofia era a menina mais tímida da cidade.",
+   "set": "driveway",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "pose",
+     "pose": "cover",
+     "face": "blushing",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "No primeiro dia de aula, a professora pediu para ela se apresentar.",
+   "set": "school_hall",
+   "place": {
+    "sofia": [
+     -3,
+     0.5,
+     -60
+    ],
+    "prof": [
+     3,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "prof",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "prof",
+     "do": "point",
+     "xy": [
+      -3,
+      0.5
+     ],
+     "at": "w8"
+    },
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Ela ficou vermelha e sumiu na frente da turma inteira.",
+   "set": "school_hall",
+   "place": {
+    "sofia": [
+     -3,
+     0.5,
+     -60
+    ],
+    "prof": [
+     3,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "blushing",
+     "at": "w1"
+    },
+    {
+     "who": "sofia",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "prof",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "A professora fez a chamada três vezes, e ninguém respondeu.",
+   "set": "school_hall",
+   "place": {
+    "prof": [
+     3,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "prof",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "neutral",
+     "at": "w2"
+    },
+    {
+     "who": "prof",
+     "do": "look",
+     "at": "w6"
+    },
+    {
+     "who": "prof",
+     "do": "pose",
+     "pose": "shrug",
+     "face": "sus",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "No recreio, um menino esbarrou nela sem querer.",
+   "set": "cafeteria",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "tiago": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "tiago",
+     "do": "run",
+     "to": [
+      -4.2,
+      2.4
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "tiago",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "sofia",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "tiago",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "follow": true,
+     "at": 0
+    },
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Ela ficou com tanta vergonha que sumiu de novo.",
+   "set": "cafeteria",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     -40
+    ],
+    "tiago": [
+     -3.2,
+     1.8,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "blushing",
+     "at": "w2"
+    },
+    {
+     "who": "sofia",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3"
+    },
+    {
+     "who": "sofia",
+     "do": "vanish",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "tiago",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "O menino ficou procurando ela pelo refeitório todo.",
+   "set": "cafeteria",
+   "place": {
+    "tiago": [
+     -3.2,
+     1.8,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "tiago",
+     "do": "look",
+     "at": "w1"
+    },
+    {
+     "who": "tiago",
+     "do": "walk",
+     "to": [
+      1.5,
+      3.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "tiago",
+     "do": "pose",
+     "pose": "headscrub",
+     "face": "sus",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "tiago",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "follow": true,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mas tinha uma coisa que a Sofia amava mais que tudo: cantar.",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "love",
+     "at": "w6"
+    },
+    {
+     "who": "sofia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Sozinha na praça, ela cantava a música mais bonita do mundo.",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "sofia",
+     "do": "nod",
+     "at": "w3"
+    },
+    {
+     "who": "sofia",
+     "do": "pose",
+     "pose": "hold_forward",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "sofia",
+     "size": "wide",
+     "height": "high",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "E sem perceber, a cidade inteira parou para ouvir.",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "tiago": [
+     -5,
+     2,
+     -112
+    ],
+    "prof": [
+     5,
+     2,
+     112
+    ],
+    "ana": [
+     3.5,
+     -3.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "tiago",
+     "do": "face",
+     "face": "love",
+     "at": "w3"
+    },
+    {
+     "who": "prof",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    },
+    {
+     "who": "ana",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    4,
+    3
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "tiago",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    },
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Quando ela viu todo mundo olhando...",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "tiago": [
+     -5,
+     2,
+     -112
+    ],
+    "prof": [
+     5,
+     2,
+     112
+    ],
+    "ana": [
+     3.5,
+     -3.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "ela ficou com vergonha e começou a sumir.",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "tiago": [
+     -5,
+     2,
+     -112
+    ],
+    "prof": [
+     5,
+     2,
+     112
+    ],
+    "ana": [
+     3.5,
+     -3.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "blushing",
+     "at": "w1"
+    },
+    {
+     "who": "sofia",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2"
+    },
+    {
+     "who": "sofia",
+     "do": "vanish",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Mas todo mundo começou a aplaudir.",
+   "set": "park",
+   "place": {
+    "tiago": [
+     -5,
+     2,
+     -112
+    ],
+    "prof": [
+     5,
+     2,
+     112
+    ],
+    "ana": [
+     3.5,
+     -3.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "tiago",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "prof",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "ana",
+     "do": "pose",
+     "pose": "tada",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "on": "ana",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "E ela voltou na hora, sorrindo.",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "tiago": [
+     -5,
+     2,
+     -112
+    ],
+    "prof": [
+     5,
+     2,
+     112
+    ],
+    "ana": [
+     3.5,
+     -3.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "sofia",
+     "do": "appear",
+     "at": "w2"
+    },
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "sofia",
+     "do": "wave",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Naquele dia, ela descobriu que a vergonha passa quando a gente faz o que ama.",
+   "set": "park",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "ana": [
+     2.8,
+     3.2,
+     150
+    ]
+   },
+   "do": [
+    {
+     "who": "ana",
+     "do": "walk",
+     "to": [
+      2.6,
+      2.4
+     ],
+     "at": 0
+    },
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "ana",
+     "do": "hug",
+     "to": "sofia",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    },
+    {
+     "on": "sofia",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Agora a Sofia só fica invisível para brincar de esconde-esconde.",
+   "set": "school_front",
+   "place": {
+    "sofia": [
+     0,
+     0.5,
+     0
+    ],
+    "tiago": [
+     4,
+     2,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "sofia",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "sofia",
+     "do": "vanish",
+     "at": "w5"
+    },
+    {
+     "who": "tiago",
+     "do": "look",
+     "at": "w7"
+    },
+    {
+     "who": "tiago",
+     "do": "face",
+     "face": "sus",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": "sofia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "tiago",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w7"
+    }
+   ]
+  }
+ ]
+}

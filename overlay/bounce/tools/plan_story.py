@@ -779,6 +779,13 @@ def build_beat(plan, i):
             S.effect(t, "sfx", name="ui_pop", gain=0.5)
         elif verb == "show":
             a.visible = [(0.0, False), (t, True)]
+        elif verb == "appear":                       # pops back into view with sparkles (after vanish, or hidden from 0)
+            a.visible = [v for v in a.visible if v[0] < t - 1e-9] + [(t, True)]
+            if len(a.visible) == 1:
+                a.visible = [(0.0, False), (t, True)]
+            S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=6, area=1.6)
+            S.effect(t, "sfx", name="sparkle", gain=0.6)
+            reactions.append((t, a))
         else:
             raise ValueError("unknown verb %r in beat %d" % (verb, i))
     for d in b.get("do", []):

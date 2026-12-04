@@ -13,7 +13,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 - [ ] Nessa cidade, cada mentira deixa uma pinta azul no rosto.
 - [ ] Nessa cidade, quem dorme menos de oito horas vira estátua.
 - [ ] Nessa cidade, cada elogio faz você brilhar no escuro.
-- [ ] Nessa cidade, quem fica com vergonha fica invisível.
+- [x] Nessa cidade, quem fica com vergonha fica invisível. (invisivel)
 - [ ] Nessa cidade, a sua sombra faz tudo o que você tem vontade de fazer, mas não faz.
 - [ ] Nessa cidade, quem chora faz chover em cima da própria casa.
 - [ ] Nessa cidade, cada ano de idade aparece escrito na sua testa.
