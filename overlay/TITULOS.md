@@ -6,7 +6,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 ## Corpo e aparência
 - [x] Nessa cidade, toda vez que você mente, o seu nariz cresce. (nariz_cresce)
 - [ ] Nessa cidade, a sua altura muda conforme o seu humor.
-- [ ] Nessa cidade, quem fica com raiva vira um tomate.
+- [x] Nessa cidade, quem fica com raiva vira um tomate. (tomate)
 - [ ] Nessa cidade, o seu cabelo muda de cor com o que você pensa.
 - [ ] Nessa cidade, quem fala palavrão fica sem boca por um dia.
 - [ ] Nessa cidade, toda vez que alguém ri de você, você encolhe um centímetro.
