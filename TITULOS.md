@@ -17,7 +17,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 - [ ] Nessa cidade, a sua sombra faz tudo o que você tem vontade de fazer, mas não faz.
 - [ ] Nessa cidade, quem chora faz chover em cima da própria casa.
 - [ ] Nessa cidade, cada ano de idade aparece escrito na sua testa.
-- [ ] Nessa cidade, quem fica com medo vira uma galinha.
+- [x] Nessa cidade, quem fica com medo vira uma galinha. (galinha)
 - [ ] Nessa cidade, quem espirra troca de corpo com quem está mais perto.
 
 ## Dinheiro e trabalho
@@ -87,7 +87,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 - [ ] Nessa cidade, todo mundo troca de casa à meia-noite.
 - [ ] Nessa cidade, quem buzina vira um pato.
 - [ ] Nessa cidade, a chuva cai de baixo para cima.
-- [ ] Nessa cidade, a gravidade desliga uma hora por dia.
+- [x] Nessa cidade, a gravidade desliga uma hora por dia. (gravidade)
 - [ ] Nessa cidade, é proibido dizer "não".
 - [ ] Nessa cidade, cada passo que você dá ninguém mais pode dar no mesmo lugar.
 - [ ] Nessa cidade, o relógio anda para trás quando você está feliz.

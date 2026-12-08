@@ -1,0 +1,1314 @@
+{
+ "cast": {
+  "davi": "red",
+  "prof": "teacher",
+  "antonio": "gary",
+  "nora": "nora",
+  "ben": "ben",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, a gravidade desliga uma hora por dia.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     -3,
+     0.5,
+     0
+    ],
+    "nora": [
+     3,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "fly",
+     "at": 0,
+     "h": 6,
+     "dur": 0.7
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": "w2",
+     "h": 5
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "nora",
+     "size": "wide",
+     "height": "chest",
+     "az": -25,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "E ninguém sabe qual vai ser a hora.",
+   "set": "driveway",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think",
+     "face": "worried"
+    },
+    {
+     "who": "davi",
+     "do": "look",
+     "at": "w5",
+     "turn": 30,
+     "nod": -20
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "O Davi estava indo para a escola quando começou a flutuar.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "davi",
+     "do": "fly",
+     "at": "w8",
+     "h": 5
+    },
+    {
+     "who": "davi",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "A professora subiu junto, bem no meio da aula.",
+   "set": "school_hall",
+   "place": {
+    "prof": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "prof",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "happy"
+    },
+    {
+     "who": "prof",
+     "do": "fly",
+     "at": "w2",
+     "h": 3
+    },
+    {
+     "who": "prof",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w3",
+     "h": 2.5
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "prof",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "prof",
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "No refeitório, o lanche de todo mundo saiu voando.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -4,
+     0.5,
+     -30
+    ],
+    "ben": [
+     4,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "pos": [
+      0,
+      1.5,
+      3
+     ],
+     "path": [
+      [
+       0,
+       0,
+       1.5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w5",
+       0,
+       1.5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w9",
+       0.6,
+       1.5,
+       200,
+       6.5,
+       40
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "pos": [
+      -1.8,
+      1.5,
+      3
+     ],
+     "path": [
+      [
+       0,
+       -1.8,
+       1.5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w5",
+       -1.8,
+       1.5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w9",
+       -1.2000000000000002,
+       1.5,
+       200,
+       7.5,
+       40
+      ]
+     ]
+    },
+    {
+     "prop": "cookie",
+     "pos": [
+      1.8,
+      1.5,
+      3
+     ],
+     "path": [
+      [
+       0,
+       1.8,
+       1.5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w5",
+       1.8,
+       1.5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w9",
+       2.4,
+       1.5,
+       200,
+       5.5,
+       40
+      ]
+     ]
+    },
+    {
+     "prop": "soda",
+     "pos": [
+      0.8,
+      1,
+      3
+     ],
+     "path": [
+      [
+       0,
+       0.8,
+       1,
+       0,
+       3,
+       0
+      ],
+      [
+       "w5",
+       0.8,
+       1,
+       0,
+       3,
+       0
+      ],
+      [
+       "w9",
+       1.4,
+       1,
+       200,
+       8,
+       40
+      ]
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "zoe",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Por isso todo mundo aprendeu a se segurar.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     -3,
+     0.5,
+     0
+    ],
+    "nora": [
+     3,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Menos o seu Antônio, que dormiu no banco da praça.",
+   "set": "park",
+   "place": {
+    "antonio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "antonio",
+     "do": "lie",
+     "at": 0,
+     "x": 0,
+     "y": 0.5,
+     "z": 2.55,
+     "yaw": 90
+    },
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      0,
+      0.5,
+      2.05
+     ],
+     "size": [
+      8,
+      2.6,
+      0.45
+     ],
+     "color": "#9a6234"
+    },
+    {
+     "pos": [
+      0,
+      -0.85,
+      2.5
+     ],
+     "size": [
+      8,
+      0.35,
+      1.7
+     ],
+     "color": "#9a6234"
+    },
+    {
+     "pos": [
+      -3.4,
+      0.5,
+      0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      2.05
+     ],
+     "color": "#2b2b2b"
+    },
+    {
+     "pos": [
+      3.4,
+      0.5,
+      0
+     ],
+     "size": [
+      0.5,
+      2.2,
+      2.05
+     ],
+     "color": "#2b2b2b"
+    }
+   ]
+  },
+  {
+   "text": "Quando ele acordou, estava mais alto que as árvores.",
+   "set": "park",
+   "place": {
+    "antonio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "antonio",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "flying": {
+    "antonio": 17
+   },
+   "shots": [
+    {
+     "on": "antonio",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "antonio",
+     "size": "wide",
+     "height": "high",
+     "az": 30,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Ele gritou por socorro, mas todo mundo estava flutuando também.",
+   "set": "park",
+   "place": {
+    "antonio": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -6,
+     0.5,
+     -30
+    ],
+    "zoe": [
+     6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "antonio",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "antonio": 17,
+    "ben": 5,
+    "zoe": 6
+   },
+   "shots": [
+    {
+     "on": "antonio",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": 0
+    },
+    {
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "O Davi teve uma ideia.",
+   "set": "park",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "neutral"
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "davi",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "davi",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Ele chamou os amigos para fazer uma corrente, um segurando no outro.",
+   "set": "park",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -9,
+     0.5,
+     -90
+    ],
+    "ben": [
+     9,
+     0.5,
+     90
+    ],
+    "zoe": [
+     -13,
+     2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "wave",
+     "at": 0,
+     "side": "r"
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "at": "w2",
+     "to": [
+      -4,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "run",
+     "at": "w3",
+     "to": [
+      4,
+      0.5
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": "w4",
+     "to": [
+      -8,
+      0.5
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "davi",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w3"
+    },
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": "w8"
+    }
+   ]
+  },
+  {
+   "text": "Eles subiram bem alto e alcançaram o seu Antônio.",
+   "set": "park",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -4,
+     0.5,
+     0
+    ],
+    "ben": [
+     4,
+     0.5,
+     0
+    ],
+    "antonio": [
+     0,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "fly",
+     "at": 0,
+     "h": 14,
+     "dur": 2.2
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": 0,
+     "h": 9.5,
+     "dur": 2
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": 0,
+     "h": 5,
+     "dur": 1.7
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "both_arms_up",
+     "keep": true,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "antonio": 17
+   },
+   "shots": [
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "antonio",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Mas aí a hora acabou.",
+   "set": "park",
+   "place": {
+    "davi": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "antonio": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "davi": 15,
+    "antonio": 17
+   },
+   "shots": [
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "antonio",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w2"
+    }
+   ]
+  },
+  {
+   "text": "E a gravidade ligou de novo!",
+   "set": "park",
+   "place": {
+    "davi": [
+     -3,
+     0.5,
+     0
+    ],
+    "antonio": [
+     3,
+     0.5,
+     0
+    ],
+    "nora": [
+     -9,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "drop",
+     "at": "w4+0.5",
+     "height": 14
+    },
+    {
+     "who": "antonio",
+     "do": "drop",
+     "at": "w4+0.7",
+     "height": 16
+    },
+    {
+     "who": "nora",
+     "do": "drop",
+     "at": "w4+0.3",
+     "height": 9
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "high",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Caiu todo mundo na grama, um depois do outro.",
+   "set": "park",
+   "place": {
+    "davi": [
+     -5,
+     0.5,
+     0
+    ],
+    "antonio": [
+     1,
+     0.5,
+     0
+    ],
+    "nora": [
+     7,
+     0.5,
+     0
+    ],
+    "ben": [
+     -11,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "drop",
+     "at": "w1",
+     "height": 5
+    },
+    {
+     "who": "antonio",
+     "do": "drop",
+     "at": "w2",
+     "height": 6
+    },
+    {
+     "who": "nora",
+     "do": "drop",
+     "at": "w0+0.35",
+     "height": 4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "O seu Antônio levantou, deu risada e abraçou o Davi.",
+   "set": "park",
+   "place": {
+    "davi": [
+     -3,
+     0.5,
+     -60
+    ],
+    "antonio": [
+     3,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "davi",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "antonio",
+     "do": "hug",
+     "at": "w7",
+     "to": "davi"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "antonio",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "antonio",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Naquele dia, a cidade descobriu que ninguém cai sozinho quando tem amigo por perto.",
+   "set": "park",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -6.5,
+     0,
+     -20
+    ],
+    "antonio": [
+     4.5,
+     0.5,
+     20
+    ],
+    "ben": [
+     -11.5,
+     0,
+     -20
+    ],
+    "zoe": [
+     9,
+     0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "antonio",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w6",
+     "side": "r"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w9",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "davi",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "at": "w4"
+    },
+    {
+     "on": "antonio",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Agora o seu Antônio só dorme dentro de casa.",
+   "set": "bedroom",
+   "place": {
+    "antonio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "antonio",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": {
+      "x": -8.4,
+      "y": -3,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 60,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -8.4,
+      "y": -3,
+      "yaw": -90
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 90,
+     "at": "w5"
+    }
+   ]
+  }
+ ]
+}

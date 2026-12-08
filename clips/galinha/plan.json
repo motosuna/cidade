@@ -1,0 +1,1337 @@
+{
+ "cast": {
+  "pedro": "theo",
+  "mae": "mom",
+  "dir": "principal",
+  "prof": "teacher",
+  "bia": "mia",
+  "m1": "jax",
+  "m2": "ben"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, quem fica com medo vira uma galinha.",
+   "set": "school_front",
+   "place": {
+    "pedro": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "pedro",
+     "do": "turkey",
+     "at": "w6",
+     "id": "g0"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "g0",
+     "style": "chicken",
+     "scale": 1.15
+    }
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": -90
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "E o Pedro era o menino mais medroso da cidade.",
+   "set": "driveway",
+   "place": {
+    "pedro": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "at": "w2",
+     "pose": "cover",
+     "face": "worried"
+    },
+    {
+     "who": "pedro",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Quando apagaram a luz do quarto dele... ele tremeu todo e virou uma galinha.",
+   "set": "bedroom",
+   "place": {
+    "pedro": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "pedro",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "pedro",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_face",
+     "face": "worried"
+    },
+    {
+     "who": "pedro",
+     "do": "turkey",
+     "at": "w11",
+     "id": "g1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g1",
+     "style": "chicken",
+     "scale": 1.15
+    }
+   ],
+   "look": "hall_night",
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": "w6"
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "at": "w11"
+    }
+   ]
+  },
+  {
+   "text": "A mãe acendeu a luz e levou um susto.",
+   "set": "bedroom",
+   "place": {
+    "mae": [
+     5,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      0.8
+     ]
+    },
+    {
+     "who": "mae",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g2",
+     "style": "chicken",
+     "scale": 1.15,
+     "at": [
+      -1,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "mae",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -1,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Tinha uma galinha dormindo na cama do filho!",
+   "set": "bedroom",
+   "place": {
+    "mae": [
+     3,
+     0.8,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g3",
+     "style": "chicken",
+     "scale": 1.15,
+     "at": [
+      -1,
+      0.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -1,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "at": 0
+    },
+    {
+     "on": "mae",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Na escola, a diretora chamou o nome dele bem alto.",
+   "set": "school_hall",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -60
+    ],
+    "dir": [
+     4,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "dir",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -3,
+      0.5
+     ]
+    },
+    {
+     "who": "dir",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "face": "angry"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "on": "dir",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Có có!",
+   "set": "school_hall",
+   "place": {
+    "pedro": [
+     -3,
+     0.5,
+     -60
+    ],
+    "dir": [
+     4,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "turkey",
+     "at": 0,
+     "id": "g4"
+    },
+    {
+     "who": "dir",
+     "do": "shock",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g4",
+     "style": "chicken",
+     "scale": 1.15
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 0.5,
+      "yaw": -60
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Virou galinha de novo.",
+   "set": "school_hall",
+   "place": {
+    "dir": [
+     4,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "dir",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g5",
+     "style": "chicken",
+     "scale": 1.15,
+     "at": [
+      -3,
+      0.5,
+      -60
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 0.5,
+      "yaw": -60
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "E saiu correndo pelo corredor inteiro.",
+   "set": "school_hall",
+   "place": {},
+   "do": [],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g6",
+     "style": "chicken",
+     "scale": 1.15,
+     "at": [
+      -10,
+      0.5,
+      -90
+     ],
+     "walk": [
+      [
+       "w0",
+       12,
+       0.5
+      ]
+     ],
+     "speed": 4.5
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -4,
+      "y": 0.5,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 40,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 5,
+      "y": 0.5,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -40,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "A professora teve que correr atrás dele.",
+   "set": "school_hall",
+   "place": {
+    "prof": [
+     -13,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "prof",
+     "do": "run",
+     "at": "w2",
+     "to": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "who": "prof",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "g7",
+     "style": "chicken",
+     "scale": 1.15,
+     "at": [
+      -6,
+      0.5,
+      -90
+     ],
+     "walk": [
+      [
+       "w0",
+       12,
+       0.5
+      ]
+     ],
+     "speed": 7
+    }
+   ],
+   "shots": [
+    {
+     "on": "prof",
+     "size": "wide",
+     "height": "chest",
+     "az": 40,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Os meninos riam e chamavam ele de frango.",
+   "set": "school_hall",
+   "place": {
+    "m1": [
+     3,
+     0.5,
+     60
+    ],
+    "m2": [
+     5.5,
+     2,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "m1",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -3,
+      0.5
+     ]
+    },
+    {
+     "who": "m1",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "m2",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "m2",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g8",
+     "style": "chicken",
+     "scale": 1.15,
+     "at": [
+      -3,
+      0.5,
+      -60
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "m1",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -3,
+      "y": 0.5,
+      "yaw": -60
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Mas um dia, um cachorrão apareceu no parque.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "pedro",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "d0",
+     "style": "dog",
+     "scale": 1.7,
+     "at": [
+      11,
+      0.5,
+      90
+     ],
+     "walk": [
+      [
+       "w0",
+       1,
+       0.5
+      ]
+     ],
+     "speed": 5
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -2,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "E a irmãzinha dele, a Bia, estava bem na frente.",
+   "set": "park",
+   "place": {
+    "bia": [
+     -1,
+     0.5,
+     -50
+    ],
+    "pedro": [
+     -8,
+     0.5,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": "w7",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "d1",
+     "style": "dog",
+     "scale": 1.7,
+     "at": [
+      4,
+      0.5,
+      90
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": "bia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1.5,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Todo mundo ficou com medo e virou galinha.",
+   "set": "park",
+   "place": {
+    "m1": [
+     -8,
+     2.5,
+     -35
+    ],
+    "m2": [
+     -12,
+     0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "m1",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "m2",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "m1",
+     "do": "turkey",
+     "at": "w6",
+     "id": "c1"
+    },
+    {
+     "who": "m2",
+     "do": "turkey",
+     "at": "w7",
+     "id": "c2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "c1",
+     "style": "chicken",
+     "scale": 1.15
+    },
+    {
+     "id": "c2",
+     "style": "chicken",
+     "scale": 1.15
+    }
+   ],
+   "shots": [
+    {
+     "on": "m1",
+     "size": "wide",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -9,
+      "y": 1.5,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "O Pedro também estava tremendo.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -6,
+     0.5,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_face",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Mas ele respirou fundo, e ficou na frente da irmã.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -8,
+     0.5,
+     -90
+    ],
+    "bia": [
+     -5,
+     -3.3,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": "w3",
+     "face": "neutral"
+    },
+    {
+     "who": "pedro",
+     "do": "walk",
+     "at": "w5",
+     "to": [
+      -0.5,
+      0.8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "d2",
+     "style": "dog",
+     "scale": 1.7,
+     "at": [
+      5,
+      0.5,
+      90
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "O cachorro parou, cheirou... e deu uma lambida nele.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -0.8,
+     0.8,
+     -60
+    ],
+    "bia": [
+     -5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "d3",
+     "style": "dog",
+     "scale": 1.7,
+     "at": [
+      6,
+      0.8,
+      90
+     ],
+     "walk": [
+      [
+       "w0",
+       2.6,
+       0.8
+      ]
+     ],
+     "speed": 3,
+     "pecks": [
+      "w3",
+      "w7"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 1,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 1,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": -5,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Ele só queria brincar!",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -1.5,
+     0.8,
+     -40
+    ],
+    "bia": [
+     -6,
+     -0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    },
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "d4",
+     "style": "dog",
+     "scale": 1.7,
+     "at": [
+      3.8,
+      0.8,
+      90
+     ],
+     "pecks": [
+      "w0",
+      "w2"
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "text": "Naquele dia, o Pedro descobriu que coragem não é não ter medo.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "pose",
+     "at": "w4",
+     "pose": "think",
+     "face": "happy"
+    },
+    {
+     "who": "pedro",
+     "do": "nod",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "at": 0
+    },
+    {
+     "on": "pedro",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "É cuidar de quem a gente ama, mesmo com medo.",
+   "set": "park",
+   "place": {
+    "pedro": [
+     -2,
+     0.5,
+     -40
+    ],
+    "bia": [
+     2,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "pedro",
+     "do": "hug",
+     "at": "w4",
+     "to": "bia"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Agora ele só vira galinha quando vê uma barata.",
+   "set": "bedroom",
+   "place": {
+    "pedro": [
+     -2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "pedro",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    },
+    {
+     "who": "pedro",
+     "do": "turkey",
+     "at": "w6",
+     "id": "g9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "g9",
+     "style": "chicken",
+     "scale": 1.15
+    },
+    {
+     "id": "r",
+     "style": "roach",
+     "scale": 0.55,
+     "at": [
+      6,
+      1.5,
+      90
+     ],
+     "walk": [
+      [
+       "w0",
+       1,
+       1.5
+      ]
+     ],
+     "speed": 3
+    }
+   ],
+   "shots": [
+    {
+     "on": "pedro",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 1,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": "w5"
+    }
+   ]
+  }
+ ]
+}

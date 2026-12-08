@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tomato")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tomato", "chicken", "roach")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -168,6 +168,26 @@ def tomato(k, mood="angry"):
         k.box((0.7, 0.26, 0.26), (sx * 1.85, 0, 2.05), "#2f9e44", rot=(0, sx * 30, 0), bevel=0.08)  # arms
 
 
+def chicken(k):
+    """A scared kid turned into a chubby little hen (canal Cidade): round white body, red comb, big shiny eyes."""
+    white, cream, orange, red = "#fbf8ef", "#f1e9d6", "#f59e0b", "#e5322d"
+    k.sphere(1.35, (0, -0.15, 1.7), white, scale=(1.05, 1.12, 0.95), rough=0.55)               # body
+    k.sphere(0.98, (0, 0.55, 3.05), white, scale=(1.0, 0.95, 1.0), rough=0.55)                  # head
+    for y, z, r in ((0.35, 4.1, 0.3), (0.72, 4.05, 0.26), (0.02, 3.98, 0.24)):                   # comb
+        k.sphere(r, (0, y, z), red, scale=(0.6, 1.0, 1.0), rough=0.4)
+    _eyes(k, 0.42, 1.38, 3.28, r=0.27)
+    k.box((0.46, 0.55, 0.24), (0, 1.62, 2.86), orange, bevel=0.11)                               # beak
+    k.box((0.34, 0.4, 0.16), (0, 1.52, 2.66), "#d97706", bevel=0.07)
+    k.sphere(0.17, (0, 1.38, 2.42), red, scale=(0.8, 0.7, 1.3), rough=0.4)                        # wattle
+    for sx in (-1, 1):
+        k.sphere(0.17, (sx * 0.66, 1.25, 2.86), "#ffb4b4", scale=(1, 0.45, 0.7), rough=0.6)       # cheeks
+        k.sphere(0.72, (sx * 1.3, -0.2, 1.8), cream, scale=(0.35, 1.2, 0.85), rough=0.6)          # wings
+        k.box((0.2, 0.2, 0.62), (sx * 0.5, 0, 0.42), orange, bevel=0.07)                          # legs
+        k.box((0.55, 0.72, 0.16), (sx * 0.5, 0.18, 0.08), orange, bevel=0.06)                     # feet
+    for z, x in ((2.35, 0.0), (2.1, -0.4), (2.1, 0.4)):                                           # tail
+        k.sphere(0.42, (x, -1.6, z), cream, scale=(0.6, 1.0, 1.2), rough=0.6)
+
+
 def gatekeeper(k, pose="down", red=False):
     """The maze's Gatekeeper (2026-11-20): a hunched stone giant, mossy, heavy brow, glowing eyes (cyan, or red when
     it hunts), a big nose (it sniffs) and arms so long the fists hang by its ankles. Kid-sized like the other
@@ -236,6 +256,10 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         dog(k)
     elif style == "tomato":                          # "tomato" (angry) or "tomato:happy"
         tomato(k, mood=arg or "angry")
+    elif style == "chicken":
+        chicken(k)
+    elif style == "roach":
+        beetle(k, shell="#7a4a21")
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"
         opts = arg.split(":") if arg else []
         gatekeeper(k, pose=next((o for o in opts if o in ("down", "reach", "wide")), "down"), red="red" in opts)
