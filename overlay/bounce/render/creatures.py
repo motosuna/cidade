@@ -16,7 +16,7 @@ import math
 
 import proplib
 
-STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tomato", "chicken", "roach")
+STYLES = ("beetle", "ladybug", "firefly", "cootie", "queen", "dog", "gatekeeper", "tomato", "chicken", "roach", "duck", "plate", "trophy")
 
 
 def _eyes(k, x0, y, z, r=0.32, angry=False):
@@ -188,6 +188,52 @@ def chicken(k):
         k.sphere(0.42, (x, -1.6, z), cream, scale=(0.6, 1.0, 1.2), rough=0.6)
 
 
+def duck(k):
+    """Someone who honked, turned into a chubby yellow duck (canal Cidade)."""
+    yellow, wing, orange = "#ffd83d", "#f6c21c", "#f97316"
+    k.sphere(1.35, (0, -0.25, 1.55), yellow, scale=(1.05, 1.2, 0.85), rough=0.55)               # body
+    k.sphere(1.0, (0, 0.55, 3.0), yellow, scale=(1.0, 0.95, 1.0), rough=0.55)                    # head
+    _eyes(k, 0.42, 1.38, 3.28, r=0.27)
+    k.box((0.95, 0.8, 0.2), (0, 1.7, 2.82), orange, bevel=0.09)                                  # flat bill
+    k.box((0.75, 0.6, 0.14), (0, 1.6, 2.63), "#c2410c", bevel=0.06)
+    k.sphere(0.2, (0, 0.5, 4.02), wing, scale=(0.6, 1.2, 1.1), rough=0.6)                         # tuft
+    for sx in (-1, 1):
+        k.sphere(0.17, (sx * 0.68, 1.27, 2.85), "#ff9d9d", scale=(1, 0.45, 0.7), rough=0.6)       # cheeks
+        k.sphere(0.72, (sx * 1.32, -0.3, 1.65), wing, scale=(0.35, 1.2, 0.8), rough=0.6)          # wings
+        k.box((0.2, 0.2, 0.55), (sx * 0.5, 0, 0.4), orange, bevel=0.07)                           # legs
+        k.box((0.72, 0.8, 0.14), (sx * 0.5, 0.22, 0.07), orange, bevel=0.06)                      # webbed feet
+    k.sphere(0.5, (0, -1.8, 2.0), wing, scale=(0.7, 1.0, 1.0), rough=0.6)                         # tail
+
+
+def plate(k, dirty=False):
+    """A kid who skipped the dishes, turned into a dinner plate standing on little legs (canal Cidade)."""
+    k.sphere(1.75, (0, 0, 2.35), "#f8fafc", scale=(1.0, 0.2, 1.0), rough=0.15)                   # rim
+    k.sphere(1.48, (0, 0.14, 2.35), "#60a5fa", scale=(1.0, 0.18, 1.0), rough=0.2)                # blue ring
+    k.sphere(1.32, (0, 0.24, 2.35), "#ffffff", scale=(1.0, 0.18, 1.0), rough=0.12)               # centre
+    _eyes(k, 0.45, 0.52, 2.65, r=0.28)
+    for sx in (-1, 1):
+        k.box((0.4, 0.1, 0.12), (sx * 0.18, 0.5, 1.82), "#4a0d0d", rot=(0, sx * -22, 0), bevel=0.04)   # smile
+        k.box((0.24, 0.24, 0.7), (sx * 0.55, 0, 0.4), "#475569", bevel=0.08)                     # legs
+        k.box((0.5, 0.65, 0.18), (sx * 0.55, 0.12, 0.09), "#334155", bevel=0.06)                 # shoes
+        k.box((0.8, 0.2, 0.2), (sx * 2.0, 0, 2.2), "#475569", rot=(0, sx * 28, 0), bevel=0.07)   # arms
+    if dirty:
+        for x, z, r in ((-0.8, 1.7, 0.28), (0.75, 1.55, 0.22), (0.9, 3.15, 0.2), (-0.55, 3.35, 0.17)):
+            k.sphere(r, (x, 0.45, z), "#c2410c", scale=(1.3, 0.25, 0.9), rough=0.5)
+
+
+def trophy(k):
+    """A golden cup (canal Cidade); about 3 tall at scale 1, hold it with scale 0.5 and a "z"."""
+    gold = "#fbbf24"
+    k.box((1.5, 1.2, 0.5), (0, 0, 0.25), "#7c2d12", bevel=0.1)                                   # base
+    k.box((0.35, 0.35, 0.9), (0, 0, 0.95), gold, rough=0.2, bevel=0.08)                          # stem
+    k.sphere(0.95, (0, 0, 2.15), gold, scale=(1.0, 0.85, 1.0), rough=0.18)                       # cup
+    k.box((2.0, 1.55, 0.22), (0, 0, 2.85), gold, rough=0.18, bevel=0.1)                          # lip
+    for sx in (-1, 1):
+        k.box((0.5, 0.22, 0.2), (sx * 1.1, 0, 2.55), gold, rough=0.2, bevel=0.07)                # handles
+        k.box((0.2, 0.22, 0.75), (sx * 1.3, 0, 2.25), gold, rough=0.2, bevel=0.07)
+        k.box((0.45, 0.22, 0.2), (sx * 1.1, 0, 1.92), gold, rough=0.2, bevel=0.07)
+
+
 def gatekeeper(k, pose="down", red=False):
     """The maze's Gatekeeper (2026-11-20): a hunched stone giant, mossy, heavy brow, glowing eyes (cyan, or red when
     it hunts), a big nose (it sniffs) and arms so long the fists hang by its ankles. Kid-sized like the other
@@ -258,6 +304,12 @@ def build(style_spec, loc=(0, 0, 0), yaw=0.0, scale=1.0):
         tomato(k, mood=arg or "angry")
     elif style == "chicken":
         chicken(k)
+    elif style == "duck":
+        duck(k)
+    elif style == "plate":                           # "plate" or "plate:dirty"
+        plate(k, dirty=(arg == "dirty"))
+    elif style == "trophy":
+        trophy(k)
     elif style == "roach":
         beetle(k, shell="#7a4a21")
     elif style == "gatekeeper":                      # "gatekeeper", "gatekeeper:reach", "gatekeeper:wide:red"

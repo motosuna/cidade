@@ -1,0 +1,885 @@
+{
+ "cast": {
+  "caio": "theo",
+  "mae": "mom",
+  "ana": "mia",
+  "meren": "lunchlady"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, quem não lava a louça vira prato.",
+   "set": "driveway",
+   "place": {
+    "caio": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "caio",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "caio",
+     "do": "turkey",
+     "at": "w7",
+     "id": "p"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "plate",
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "text": "E o Caio odiava lavar louça.",
+   "set": "dining_room",
+   "place": {
+    "caio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "on": "dining_table"
+    }
+   ],
+   "shots": [
+    {
+     "on": "caio",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "caio",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Depois do almoço, a mãe pediu para ele lavar tudo.",
+   "set": "dining_room",
+   "place": {
+    "caio": [
+     -3.5,
+     0.5,
+     -25
+    ],
+    "mae": [
+     3.5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point"
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "caio",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "on": "dining_table"
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Ele disse que lavava depois... e virou um prato bem no meio da sala.",
+   "set": "dining_room",
+   "place": {
+    "caio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug",
+     "face": "smug"
+    },
+    {
+     "who": "caio",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "caio",
+     "do": "turkey",
+     "at": "w7",
+     "id": "p"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "plate",
+     "scale": 1.1
+    }
+   ]
+  },
+  {
+   "text": "A irmã dele, a Ana, começou a rir.",
+   "set": "dining_room",
+   "place": {
+    "ana": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ana",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ana",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "ana",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "ana",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "ana",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "No dia seguinte, ele fingiu que estava dormindo.",
+   "set": "bedroom",
+   "place": {
+    "caio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -8,
+      "y": -3,
+      "yaw": -90
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 90,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -8,
+      "y": -3,
+      "yaw": -90
+     },
+     "size": "medium",
+     "height": "high",
+     "az": 70,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Puf! Virou prato em cima da cama.",
+   "set": "bedroom",
+   "place": {},
+   "do": [],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "plate",
+     "scale": 1.1,
+     "at": [
+      -7.5,
+      -2,
+      -50
+     ],
+     "z": 2.5
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -7.5,
+      "y": -2,
+      "yaw": -50
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 50,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -7.5,
+      "y": -2,
+      "yaw": -50
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Na escola, ele largou o prato sujo na mesa do refeitório.",
+   "set": "cafeteria",
+   "place": {
+    "caio": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "caio",
+     "do": "hold",
+     "at": 0,
+     "item": "tray",
+     "until": "w7"
+    },
+    {
+     "who": "caio",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Puf! Agora eram dois pratos.",
+   "set": "cafeteria",
+   "place": {},
+   "do": [],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "a",
+     "style": "plate",
+     "scale": 1.1,
+     "at": [
+      -2.4,
+      0.5,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "style": "plate:dirty",
+     "scale": 1.1,
+     "at": [
+      2.4,
+      0.5,
+      0
+     ],
+     "show": "w3"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "A merendeira quase serviu arroz em cima dele!",
+   "set": "cafeteria",
+   "place": {
+    "meren": [
+     -3.2,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "meren",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hold_forward",
+     "face": "happy",
+     "keep": true
+    },
+    {
+     "who": "meren",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "plate:dirty",
+     "scale": 1.1,
+     "at": [
+      2.5,
+      0.5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Naquela noite, a mãe chegou muito cansada do trabalho.",
+   "set": "driveway",
+   "place": {
+    "mae": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "look": null,
+   "shots": [
+    {
+     "on": "mae",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "at": 0,
+     "follow": true
+    },
+    {
+     "on": "mae",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "A pia estava cheia, e ela também não aguentava mais.",
+   "set": "dining_room",
+   "place": {
+    "mae": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "pose",
+     "at": "w5",
+     "pose": "facepalm",
+     "face": "cry",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "on": "dining_table",
+     "x": -3
+    },
+    {
+     "prop": "plates_broken",
+     "on": "dining_table",
+     "x": 3
+    }
+   ],
+   "shots": [
+    {
+     "on": "mae",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "mae",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "O Caio ficou com medo de a mãe virar prato.",
+   "set": "dining_room",
+   "place": {
+    "caio": [
+     -3,
+     0.5,
+     -20
+    ],
+    "mae": [
+     4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "caio",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Então ele correu e lavou tudo sozinho.",
+   "set": "dining_room",
+   "place": {
+    "caio": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "caio",
+     "do": "pose",
+     "at": "w4",
+     "pose": "scrub",
+     "face": "happy",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "on": "dining_table"
+    }
+   ],
+   "shots": [
+    {
+     "on": "caio",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "caio",
+     "size": "medium",
+     "height": "chest",
+     "az": 5,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "A mãe sorriu e deu um abraço bem apertado nele.",
+   "set": "dining_room",
+   "place": {
+    "mae": [
+     1.7,
+     0.5,
+     50
+    ],
+    "caio": [
+     -1.7,
+     0.5,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "mae",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mae",
+     "do": "hug",
+     "at": "w5",
+     "to": "caio",
+     "until": "w9+1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Naquele dia, o Caio descobriu que ajudar em casa é um jeito de dizer eu te amo.",
+   "set": "driveway",
+   "place": {
+    "caio": [
+     -2.5,
+     0.5,
+     0
+    ],
+    "mae": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mae",
+     "do": "face",
+     "at": "w10",
+     "face": "love"
+    },
+    {
+     "who": "caio",
+     "do": "face",
+     "at": "w13",
+     "face": "love"
+    },
+    {
+     "who": "caio",
+     "do": "wave",
+     "at": "w10",
+     "side": "r"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Agora ele lava a louça cantando.",
+   "set": "dining_room",
+   "place": {
+    "caio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "pose",
+     "at": 0,
+     "pose": "scrub",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "caio",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "on": "dining_table"
+    }
+   ]
+  },
+  {
+   "text": "Só esconde a panela queimada.",
+   "set": "bedroom",
+   "place": {
+    "caio": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "caio",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "caio",
+     "do": "look",
+     "at": "w2",
+     "turn": 35,
+     "nod": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

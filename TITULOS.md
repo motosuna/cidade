@@ -59,7 +59,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 - [ ] Nessa cidade, a avó sabe tudo o que você fez durante a semana.
 - [ ] Nessa cidade, quem trai um amigo perde a voz.
 - [ ] Nessa cidade, cada abraço faz você ficar mais forte.
-- [ ] Nessa cidade, quem não lava a louça vira prato.
+- [x] Nessa cidade, quem não lava a louça vira prato. (louca_prato)
 - [ ] Nessa cidade, o caçula da família é o chefe da casa.
 - [ ] Nessa cidade, a casa encolhe toda vez que a família briga.
 - [ ] Nessa cidade, quem diz "eu te amo" ganha uma flor que nunca morre.
@@ -85,7 +85,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 - [ ] Nessa cidade, você só pode falar cem palavras por dia.
 - [ ] Nessa cidade, quem pisa na faixa branca da rua é teletransportado.
 - [ ] Nessa cidade, todo mundo troca de casa à meia-noite.
-- [ ] Nessa cidade, quem buzina vira um pato.
+- [x] Nessa cidade, quem buzina vira um pato. (buzina_pato)
 - [ ] Nessa cidade, a chuva cai de baixo para cima.
 - [x] Nessa cidade, a gravidade desliga uma hora por dia. (gravidade)
 - [ ] Nessa cidade, é proibido dizer "não".
@@ -123,7 +123,7 @@ Quando um título for usado, marque com `[x]` e escreva o nome da pasta do víde
 - [ ] Nessa cidade, quem agradece vê a casa crescer.
 - [ ] Nessa cidade, a inveja deixa a pessoa verde.
 - [ ] Nessa cidade, quem ajuda um desconhecido recebe a ajuda de volta no dia seguinte.
-- [ ] Nessa cidade, o orgulho faz a pessoa flutuar até sumir.
+- [x] Nessa cidade, o orgulho faz a pessoa flutuar até sumir. (orgulho_flutua)
 - [ ] Nessa cidade, quem divide o lanche nunca passa fome.
 - [ ] Nessa cidade, a verdade sai escrita na camiseta de todo mundo.
 - [ ] Nessa cidade, quem fofoca fica com a língua azul.

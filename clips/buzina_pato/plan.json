@@ -1,0 +1,873 @@
+{
+ "cast": {
+  "jorge": "gary",
+  "dir": "principal",
+  "davi": "red",
+  "ana": "zoe"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, quem buzina vira um pato.",
+   "set": "school_front",
+   "place": {
+    "jorge": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "jorge",
+     "do": "turkey",
+     "at": "w5",
+     "id": "p"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "text": "E o seu Jorge era o homem mais apressado da cidade.",
+   "set": "driveway",
+   "place": {
+    "jorge": [
+     -10,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "De manhã, um menino demorou para atravessar a rua.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     -8,
+     0.5,
+     -90
+    ],
+    "jorge": [
+     7,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "davi",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hips",
+     "face": "angry",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "O seu Jorge buzinou... e virou um pato! Quá quá!",
+   "set": "school_front",
+   "place": {
+    "jorge": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": "w2",
+     "pose": "point",
+     "face": "furious"
+    },
+    {
+     "who": "jorge",
+     "do": "turkey",
+     "at": "w6",
+     "id": "p"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.1,
+     "pecks": [
+      "w8",
+      "w9"
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "A diretora viu tudo e quase caiu de tanto rir.",
+   "set": "school_front",
+   "place": {
+    "dir": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "dir",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "dir",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "dir",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "dir",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "dir",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "No dia seguinte, ele buzinou na porta da escola.",
+   "set": "school_front",
+   "place": {
+    "jorge": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point",
+     "face": "angry"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Virou pato de novo e saiu andando pela calçada.",
+   "set": "school_front",
+   "place": {},
+   "do": [],
+   "life": [
+    2,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.1,
+     "at": [
+      -7,
+      0.5,
+      -90
+     ],
+     "walk": [
+      [
+       "w4",
+       6,
+       0.5
+      ]
+     ],
+     "speed": 4.5
+    }
+   ]
+  },
+  {
+   "text": "No parque, ele buzinou para um cachorro.",
+   "set": "park",
+   "place": {
+    "jorge": [
+     -4,
+     0.5,
+     -80
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": "w3",
+     "pose": "point",
+     "face": "angry"
+    },
+    {
+     "who": "jorge",
+     "do": "turkey",
+     "at": "w6",
+     "id": "p"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.1
+    },
+    {
+     "id": "c",
+     "style": "dog",
+     "scale": 0.9,
+     "at": [
+      4,
+      0.5,
+      90
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "E o cachorro correu atrás dele!",
+   "set": "park",
+   "place": {},
+   "do": [],
+   "life": [
+    1,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.1,
+     "at": [
+      -2,
+      4.5,
+      90
+     ],
+     "walk": [
+      [
+       "w0",
+       -14,
+       4.5
+      ]
+     ],
+     "speed": 6
+    },
+    {
+     "id": "c",
+     "style": "dog",
+     "scale": 0.9,
+     "at": [
+      5,
+      4.5,
+      90
+     ],
+     "walk": [
+      [
+       "w2",
+       -8,
+       4.5
+      ]
+     ],
+     "speed": 7
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": -3,
+      "y": 4.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": -6,
+      "y": 4.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Até que um dia, o pequeno Davi caiu no meio da rua.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "davi",
+     "do": "fall",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "O ônibus vinha chegando e o motorista não estava vendo.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "bus": "w3"
+  },
+  {
+   "text": "O seu Jorge não queria virar pato nunca mais.",
+   "set": "school_front",
+   "place": {
+    "jorge": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": "jorge",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "jorge",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Mas ele não pensou duas vezes e buzinou bem alto.",
+   "set": "school_front",
+   "place": {
+    "jorge": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": "w6",
+     "pose": "point",
+     "face": "scream"
+    },
+    {
+     "who": "jorge",
+     "do": "turkey",
+     "at": "w8",
+     "id": "p"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.25
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w6",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "O ônibus parou na hora e o Davi ficou salvo.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "bus": "w0",
+   "shots": [
+    {
+     "on": "davi",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "davi",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Todo mundo aplaudiu o pato mais corajoso da cidade.",
+   "set": "school_front",
+   "place": {
+    "davi": [
+     -4.5,
+     0.5,
+     -20
+    ],
+    "dir": [
+     4.5,
+     0.5,
+     20
+    ],
+    "ana": [
+     -1,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "davi",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "davi",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "dir",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "ana",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "ana",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "turkeys": [
+    {
+     "id": "p",
+     "style": "duck",
+     "scale": 1.1,
+     "at": [
+      0,
+      2.5,
+      0
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "high",
+     "az": 8,
+     "at": "w4"
+    }
+   ]
+  },
+  {
+   "text": "Naquele dia, o seu Jorge descobriu que buzina não é para ter pressa.",
+   "set": "park",
+   "place": {
+    "jorge": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "neutral"
+    },
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "É para cuidar das pessoas.",
+   "set": "park",
+   "place": {
+    "jorge": [
+     -2.8,
+     0.5,
+     -30
+    ],
+    "davi": [
+     2.8,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "davi",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "jorge",
+     "do": "high_five",
+     "at": "w2",
+     "to": "davi"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Agora ele anda de bicicleta.",
+   "set": "school_front",
+   "place": {
+    "jorge": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "ride",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ],
+     "until": "w4+0.6"
+    },
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "E só faz trim trim.",
+   "set": "park",
+   "place": {
+    "jorge": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jorge",
+     "do": "wave",
+     "at": 0,
+     "side": "r"
+    },
+    {
+     "who": "jorge",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.8
+    ],
+    [
+     "ding",
+     "w4",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "on": "jorge",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    }
+   ]
+  }
+ ]
+}

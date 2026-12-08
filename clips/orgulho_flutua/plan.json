@@ -1,0 +1,889 @@
+{
+ "cast": {
+  "bia": "lily",
+  "nora": "nora",
+  "ben": "ben",
+  "prof": "teacher"
+ },
+ "beats": [
+  {
+   "text": "Nessa cidade, o orgulho faz a pessoa flutuar até sumir.",
+   "set": "school_front",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.9
+    },
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0.05,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "bia",
+     "do": "fly",
+     "at": "w7",
+     "h": 12,
+     "dur": 1.2
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w7",
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Quanto mais você se acha, mais alto você sobe.",
+   "set": "park",
+   "place": {
+    "ben": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w4",
+     "h": 2.5,
+     "dur": 0.8
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w7",
+     "h": 6,
+     "dur": 0.8
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "A Bia ganhou um troféu na escola... e saiu do chão na mesma hora.",
+   "set": "school_hall",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ],
+    "prof": [
+     -5,
+     0.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "prof",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "bia",
+     "do": "fly",
+     "at": "w8",
+     "h": 3,
+     "dur": 0.8
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "t",
+     "style": "trophy",
+     "scale": 0.55,
+     "at": [
+      0,
+      2.9,
+      0
+     ],
+     "z": 2.6,
+     "z_keys": [
+      [
+       "w8",
+       2.6
+      ],
+      [
+       "w10",
+       5.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ela disse que era melhor que todo mundo e subiu mais um pouco.",
+   "set": "school_hall",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "smug",
+     "keep": true
+    },
+    {
+     "who": "bia",
+     "do": "fly",
+     "at": "w9",
+     "h": 4.5,
+     "dur": 0.8
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "flying": {
+    "bia": 2.5
+   },
+   "shots": [
+    {
+     "on": "bia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "at": 0
+    },
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": -15,
+     "at": "w9"
+    }
+   ]
+  },
+  {
+   "text": "Os amigos chamaram para brincar no parque.",
+   "set": "park",
+   "place": {
+    "nora": [
+     -3,
+     0.5,
+     -10
+    ],
+    "ben": [
+     3,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": 0,
+     "side": "r"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w2",
+     "side": "r"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w3"
+    }
+   ]
+  },
+  {
+   "text": "Ela respondeu que não brincava com perdedor.",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "smug",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "flying": {
+    "bia": 5
+   }
+  },
+  {
+   "text": "E subiu até a altura das árvores.",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "fly",
+     "at": 0,
+     "h": 17,
+     "dur": 1.6
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "flying": {
+    "bia": 5
+   },
+   "shots": [
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "at": 0,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Lá em cima não tinha ninguém para conversar.",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "bia",
+     "do": "look",
+     "at": "w2",
+     "turn": 45,
+     "nod": 0
+    },
+    {
+     "who": "bia",
+     "do": "look",
+     "at": "w5",
+     "turn": -45,
+     "nod": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "bia": 19
+   }
+  },
+  {
+   "text": "O vento era frio, e a cidade ficou pequenininha.",
+   "set": "school_front",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "bia",
+     "do": "look",
+     "at": "w5",
+     "turn": 0,
+     "nod": 25
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "flying": {
+    "bia": 24
+   }
+  },
+  {
+   "text": "A Bia começou a ficar com muito medo.",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_face",
+     "face": "cry",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "bia": 19
+   }
+  },
+  {
+   "text": "Ela olhou para baixo e viu a amiga Nora acenando.",
+   "set": "park",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": 0,
+     "side": "r"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w2",
+     "turn": 0,
+     "nod": -20
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "A Nora não estava com raiva, estava preocupada.",
+   "set": "park",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "worried",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "Então a Bia gritou: me desculpa, eu preciso de ajuda!",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "flying": {
+    "bia": 19
+   }
+  },
+  {
+   "text": "Na mesma hora, ela começou a descer devagarinho.",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "bia",
+     "do": "fly",
+     "at": "w3",
+     "h": 1,
+     "dur": 2.0
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "flying": {
+    "bia": 9
+   },
+   "shots": [
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": 0
+    },
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": -10,
+     "at": "w4"
+    },
+    {
+     "on": "bia",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "at": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Quando o pé tocou na grama, a Nora deu um abraço nela.",
+   "set": "park",
+   "place": {
+    "bia": [
+     -1.7,
+     0.5,
+     -45
+    ],
+    "nora": [
+     1.7,
+     0.5,
+     45
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "hug",
+     "at": "w7",
+     "to": "bia",
+     "until": "w11+1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Naquele dia, a Bia descobriu que quem se acha demais acaba ficando sozinho.",
+   "set": "park",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "neutral"
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": "w11",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Agora, quando ganha um troféu, ela divide com os amigos.",
+   "set": "school_hall",
+   "place": {
+    "bia": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -4.5,
+     0.5,
+     -35
+    ],
+    "ben": [
+     4.5,
+     0.5,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "turkeys": [
+    {
+     "id": "t",
+     "style": "trophy",
+     "scale": 0.55,
+     "at": [
+      0,
+      2.9,
+      0
+     ],
+     "z": 2.6
+    }
+   ],
+   "shots": [
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "at": 0
+    },
+    {
+     "on": {
+      "x": 0,
+      "y": 0.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 8,
+     "at": "w5"
+    }
+   ]
+  },
+  {
+   "text": "E agora só passeia com a Nora do lado, por garantia.",
+   "set": "park",
+   "place": {
+    "bia": [
+     -1.8,
+     0.5,
+     -10
+    ],
+    "nora": [
+     1.8,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "bia",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.8,
+      3.5
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1.8,
+      3.5
+     ]
+    },
+    {
+     "who": "bia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  }
+ ]
+}
